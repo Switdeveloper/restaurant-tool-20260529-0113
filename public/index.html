@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Rustic Spoon - Restaurant Management Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>The Rustic Spoon</h1>
+        <nav>
+            <ul>
+                <li><a href="#reservations">Reservations</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#loyalty">Loyalty</a></li>
+                <li><a href="#inventory">Inventory</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="reservations">
+            <h2>Reservation System</h2>
+            <div class="card">
+                <h3>New Reservation</h3>
+                <form id="reservation-form">
+                    <div>
+                        <label for="customer-name">Customer Name:</label>
+                        <input type="text" id="customer-name" required>
+                    </div>
+                    <div>
+                        <label for="party-size">Party Size:</label>
+                        <input type="number" id="party-size" min="1" required>
+                    </div>
+                    <div>
+                        <label for="reservation-date">Date:</label>
+                        <input type="date" id="reservation-date" required>
+                    </div>
+                    <div>
+                        <label for="reservation-time">Time:</label>
+                        <input type="time" id="reservation-time" required>
+                    </div>
+                    <button type="submit">Make Reservation</button>
+                </form>
+                <div id="reservations-list">
+                    <h4>Upcoming Reservations</h4>
+                    <ul id="reservations-ul">
+                        <!-- Reservations will be listed here -->
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu">
+            <h2>Menu Management</h2>
+            <div class="card">
+                <h3>Add Menu Item</h3>
+                <form id="menu-form">
+                    <div>
+                        <label for="item-name">Item Name:</label>
+                        <input type="text" id="item-name" required>
+                    </div>
+                    <div>
+                        <label for="item-description">Description:</label>
+                        <textarea id="item-description"></textarea>
+                    </div>
+                    <div>
+                        <label for="item-price">Price:</label>
+                        <input type="number" id="item-price" step="0.01" min="0" required>
+                    </div>
+                    <div>
+                        <label for="item-category">Category:</label>
+                        <select id="item-category">
+                            <option value="appetizer">Appetizer</option>
+                            <option value="entree">Entree</option>
+                            <option value="dessert">Dessert</option>
+                            <option value="drink">Drink</option>
+                        </select>
+                    </div>
+                    <button type="submit">Add Item</button>
+                </form>
+                <div id="menu-list">
+                    <h4>Current Menu</h4>
+                    <ul id="menu-ul">
+                        <!-- Menu items will be listed here -->
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews">
+            <h2>Customer Reviews</h2>
+            <div class="card">
+                <h3>Recent Reviews</h3>
+                <div id="reviews-list">
+                    <!-- Reviews will be listed here -->
+                </div>
+                <div class="review-response">
+                    <h4>Respond to Review</h4>
+                    <form id="response-form">
+                        <div>
+                            <label for="review-id">Review ID:</label>
+                            <input type="text" id="review-id" placeholder="Enter review ID to respond">
+                        </div>
+                        <div>
+                            <label for="response-text">Your Response:</label>
+                            <textarea id="response-text" required></textarea>
+                        </div>
+                        <button type="submit">Post Response</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="loyalty">
+            <h2>Loyalty Program</h2>
+            <div class="card">
+                <h3>Customer Loyalty</h3>
+                <div id="loyalty-list">
+                    <!-- Loyalty customers will be listed here -->
+                </div>
+                <div class="add-loyalty">
+                    <h4>Add Loyalty Customer</h4>
+                    <form id="loyalty-form">
+                        <div>
+                            <label for="loyalty-name">Customer Name:</label>
+                            <input type="text" id="loyalty-name" required>
+                        </div>
+                        <div>
+                            <label for="loyalty-email">Email:</label>
+                            <input type="email" id="loyalty-email" required>
+                        </div>
+                        <div>
+                            <label for="loyalty-points">Starting Points:</label>
+                            <input type="number" id="loyalty-points" min="0" value="0">
+                        </div>
+                        <button type="submit">Add Customer</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="inventory">
+            <h2>Inventory Tracking</h2>
+            <div class="card">
+                <h3>Inventory Levels</h3>
+                <div id="inventory-list">
+                    <!-- Inventory items will be listed here -->
+                </div>
+                <div class="add-inventory">
+                    <h4>Add Inventory Item</h4>
+                    <form id="inventory-form">
+                        <div>
+                            <label for="inv-item-name">Item Name:</label>
+                            <input type="text" id="inv-item-name" required>
+                        </div>
+                        <div>
+                            <label for="inv-quantity">Quantity:</label>
+                            <input type="number" id="inv-quantity" min="0" required>
+                        </div>
+                        <div>
+                            <label for="inv-unit">Unit:</label>
+                            <input type="text" id="inv-unit" value="units">
+                        </div>
+                        <div>
+                            <label for="inv-threshold">Low Stock Threshold:</label>
+                            <input type="number" id="inv-threshold" min="0" value="5">
+                        </div>
+                        <button type="submit">Add Item</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 The Rustic Spoon. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

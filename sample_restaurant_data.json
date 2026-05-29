@@ -1,0 +1,92 @@
+[
+  {
+    "name": "The Rustic Spoon",
+    "address": "123 Main Street, Austin, TX 78701",
+    "phone": "(512) 555-0123",
+    "rating": 4.5,
+    "reviewCount": 284,
+    "priceLevel": "$$",
+    "website": "https://therusticspoon.com",
+    "hours": {
+      "Monday": "11:00 AM - 9:00 PM",
+      "Tuesday": "11:00 AM - 9:00 PM",
+      "Wednesday": "11:00 AM - 9:00 PM",
+      "Thursday": "11:00 AM - 10:00 PM",
+      "Friday": "11:00 AM - 11:00 PM",
+      "Saturday": "10:00 AM - 11:00 PM",
+      "Sunday": "10:00 AM - 9:00 PM"
+    }
+  },
+  {
+    "name": "Bella Italia Trattoria",
+    "address": "456 Oak Avenue, Austin, TX 78702",
+    "phone": "(512) 555-0456",
+    "rating": 4.7,
+    "reviewCount": 156,
+    "priceLevel": "$$$",
+    "website": "https://bellaitalia-austin.com",
+    "hours": {
+      "Monday": "Closed",
+      "Tuesday": "5:00 PM - 9:00 PM",
+      "Wednesday": "5:00 PM - 9:00 PM",
+      "Thursday": "5:00 PM - 9:00 PM",
+      "Friday": "5:00 PM - 10:00 PM",
+      "Saturday": "4:00 PM - 10:00 PM",
+      "Sunday": "4:00 PM - 9:00 PM"
+    }
+  },
+  {
+    "name": "Taco Fiesta",
+    "address": "789 South Congress, Austin, TX 78704",
+    "phone": "(512) 555-0789",
+    "rating": 4.3,
+    "reviewCount": 412,
+    "priceLevel": "$",
+    "website": "https://taco-fiestatx.com",
+    "hours": {
+      "Monday": "8:00 AM - 8:00 PM",
+      "Tuesday": "8:00 AM - 8:00 PM",
+      "Wednesday": "8:00 AM - 8:00 PM",
+      "Thursday": "8:00 AM - 8:00 PM",
+      "Friday": "8:00 AM - 9:00 PM",
+      "Saturday": "8:00 AM - 9:00 PM",
+      "Sunday": "8:00 AM - 8:00 PM"
+    }
+  },
+  {
+    "name": "Green Leaf Vegetarian",
+    "address": "321 West 6th Street, Austin, TX 78701",
+    "phone": "(512) 555-0321",
+    "rating": 4.6,
+    "reviewCount": 189,
+    "priceLevel": "$$",
+    "website": "https://greenleafveg.com",
+    "hours": {
+      "Monday": "11:00 AM - 8:00 PM",
+      "Tuesday": "11:00 AM - 8:00 PM",
+      "Wednesday": "11:00 AM - 8:00 PM",
+      "Thursday": "11:00 AM - 8:00 PM",
+      "Friday": "11:00 AM - 9:00 PM",
+      "Saturday": "10:00 AM - 9:00 PM",
+      "Sunday": "10:00 AM - 8:00 PM"
+    }
+  },
+  {
+    "name": "Blue Water Seafood Grill",
+    "address": "654 Riverside Drive, Austin, TX 78701",
+    "phone": "(512) 555-0654",
+    "rating": 4.4,
+    "reviewCount": 203,
+    "priceLevel": "$$$",
+    "website": "https://bluewaterseafood.com",
+    "hours": {
+      "Monday": "Closed",
+      "Tuesday": "4:00 PM - 9:00 PM",
+      "Wednesday": "4:00 PM - 9:00 PM",
+      "Thursday": "4:00 PM - 9:00 PM",
+      "Friday": "4:00 PM - 10:00 PM",
+      "Saturday": "12:00 PM - 10:00 PM",
+      "Sunday": "12:00 PM - 9:00 PM"
+    }
+  }
+]
